@@ -52,6 +52,8 @@ EOH
 ```
 Then go to the Hammerspoon menu bar item and select `Reload Config`.
 
+Alternatively, you can go to Hammerspoon and select `Edit Config` then add just the lua script part of the example above (the part after the `cat` call).
+
 You should now have the ability to manipulate your windows in the following way:
 
 * `SHIFT-CTRL-CMD+LEFTARROW` -- Move window to the left, occupying 50% of the screen
