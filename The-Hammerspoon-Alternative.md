@@ -54,15 +54,17 @@ Then go to the Hammerspoon menu bar item and select `Reload Config`.
 
 You should now have the ability to manipulate your windows in the following way:
 
-* `SHIFT-CTRL-CMD+h` -- Move window to the left, occupying 70% of the screen
-* `SHIFT-CTRL-CMD+l` -- Move window to the right, occupying 30% of the screen
-* `SHIFT-CTRL-CMD+k` -- Move window to the top, occupying 50% of the screen
-* `SHIFT-CTRL-CMD+j` -- Move window to the bottom, occupying 50% of the screen
-* `SHIFT-CTRL-CMD+]` -- Move window to the upper right, occupying 30% of the right and 50% of the top of the screen
-* `SHIFT-CTRL-CMD+'` -- Move window to the lower right, occupying 30% of the right and 50% of the bottom of the screen
-* `SHIFT-CTRL-CMD+[` -- Move window to the upper left, occupying 70% of the right and 50% of the top of the screen
-* `SHIFT-CTRL-CMD+;` -- Move window to the lower left, occupying 30% of the right and 50% of the bottom of the screen
+* `SHIFT-CTRL-CMD+LEFTARROW -- Move window to the left, occupying 50% of the screen
+* `SHIFT-CTRL-CMD+RIGHTARROW` -- Move window to the right, occupying 50% of the screen
+* `SHIFT-CTRL-CMD+UPARROW` -- Move window to the top, occupying 50% of the screen
+* `SHIFT-CTRL-CMD+DOWNARROW` -- Move window to the bottom, occupying 50% of the screen
+* `SHIFT-CTRL-CMD+1` -- Move window to the upper right, occupying 25% of the right and 25% of the top of the screen
+* `SHIFT-CTRL-CMD+2` -- Move window to the lower right, occupying 25% of the right and 25% of the bottom of the screen
+* `SHIFT-CTRL-CMD+3` -- Move window to the upper left, occupying 25% of the right and 25% of the top of the screen
+* `SHIFT-CTRL-CMD+4` -- Move window to the lower left, occupying 25% of the right and 25% of the bottom of the screen
+* `SHIFT-CTRL-CMD+m` -- Move the window to fill the screen
+* `SHIFT-CTRL-CMD+c` -- Move the window to fill the center half of the screen
 
-Of course, you can modify this to suit your wants and desires. Add more keystrokes, change the bindings, change the `units` so that you can split 50/50/50/50 or whatever... have fun with it.
+Of course, you can modify this to suit your wants and desires. Add more keystrokes, change the bindings, change the `units` so that you can split however.. have fun with it.
 
 You can also check out Derek Wyatt's [hammerspoon-init.lua](https://github.com/derekwyatt/dotfiles/blob/master/hammerspoon-init.lua) for more inspiration if you'd like.  He's got some fun hacks in there to set all of his application windows to lay out on multiple screens with one keystroke.
