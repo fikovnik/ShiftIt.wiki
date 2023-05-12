@@ -54,7 +54,7 @@ Then go to the Hammerspoon menu bar item and select `Reload Config`.
 
 You should now have the ability to manipulate your windows in the following way:
 
-* `SHIFT-CTRL-CMD+LEFTARROW -- Move window to the left, occupying 50% of the screen
+* `SHIFT-CTRL-CMD+LEFTARROW` -- Move window to the left, occupying 50% of the screen
 * `SHIFT-CTRL-CMD+RIGHTARROW` -- Move window to the right, occupying 50% of the screen
 * `SHIFT-CTRL-CMD+UPARROW` -- Move window to the top, occupying 50% of the screen
 * `SHIFT-CTRL-CMD+DOWNARROW` -- Move window to the bottom, occupying 50% of the screen
